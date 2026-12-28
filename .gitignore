@@ -1,0 +1,6 @@
+.venv/
+logs/
+__pycache__/
+.vscode/
+.env
+hello.py
