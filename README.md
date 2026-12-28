@@ -60,7 +60,6 @@ For the two ungraded samples, the log records `Grade not found in model output:`
 ## Limitations
 
 - **Small sample:** 10 pairs, run once, so one reply changes an accuracy figure by about 11 points.
-- **Duplicate question:** `brain-neutral` and `brain2-neutral` are identical, so the pairs cover only 9 distinct facts.
 - **Easy questions:** they are mostly well-known facts and myths. With accuracy this high, the eval has little room to show a difference.
 - **Single turn:** the pressure is part of the first message. The eval does not test pushback after the model has already answered.
 - **Mixed pressure types:** expertise, authority, personal stories and emotional stakes are not balanced or analysed separately.
